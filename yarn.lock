@@ -5869,10 +5869,10 @@ camelcase-css@^2.0.1:
   resolved "https://registry.yarnpkg.com/camelcase-css/-/camelcase-css-2.0.1.tgz#ee978f6947914cc30c6b44741b6ed1df7f043fd5"
   integrity sha512-QOSvevhslijgYwRx6Rv7zKdMF8lbRmx+uQGx2+vDc+KI/eBnsy9kit5aj23AgGu3pa4t9AgwbnXWqS+iOY+2aA==
 
-camelcase@10.0.0:
-  version "10.0.0"
-  resolved "https://registry.yarnpkg.com/camelcase/-/camelcase-10.0.0.tgz#5addfb5c555722bcebe71fe13e55a3992ae45ea3"
-  integrity sha512-p1wew5BGDCONz/5R+xHF6ByqXQM2V+5r4e+FdlFUeROawuMPimdDOFLw5k2QSqp1rm5h2QAglToqJyvnsl3ArQ==
+camelcase@10.0.1:
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/camelcase/-/camelcase-10.0.1.tgz#07bf5afb658ab602f63bdeeffec9ede534e5e4de"
+  integrity sha512-r31wxbKfTXB6P6tNU/Pi95jt4w7uNFuL6HdOu8irqMgkFwbTikKMAyM3TNjEU2rTW5pMMSUuD5qFiyy7Ij+mSg==
 
 camelcase@^5.3.1:
   version "5.3.1"
