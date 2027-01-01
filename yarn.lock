@@ -5570,6 +5570,11 @@ baseline-browser-mapping@^2.11.45:
   resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.46.tgz#71f6ce7c9f367ce5c729c4eac29ed6291593a61f"
   integrity sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==
 
+baseline-browser-mapping@^2.11.46:
+  version "2.11.47"
+  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.47.tgz#b1ac07fc038700016705aef98a9d65aeacd6a9e6"
+  integrity sha512-DgQO4E9pKdgLSv5X5TutYIdi6tAgKmOPYHSw3QIIrGcJwuLRk6RiPSjiwhX99KLmXpJ8PCwRh4ROJAMedCgIWQ==
+
 batch@0.6.1:
   version "0.6.1"
   resolved "https://registry.yarnpkg.com/batch/-/batch-0.6.1.tgz#dc34314f4e679318093fc760272525f94bf25c16"
@@ -5703,16 +5708,16 @@ browser-process-hrtime@^1.0.0:
   resolved "https://registry.yarnpkg.com/browser-process-hrtime/-/browser-process-hrtime-1.0.0.tgz#3c9b4b7d782c8121e56f10106d84c0d0ffc94626"
   integrity sha512-9o5UecI3GhkpM6DrXr69PblIuWxPKk9Y0jHBRhdocZ2y7YECBFCsHm79Pr3OyR2AvjhDkabFJaDJMYRazHgsow==
 
-browserslist@4.30.0, browserslist@^4.30.0:
-  version "4.30.0"
-  resolved "https://registry.yarnpkg.com/browserslist/-/browserslist-4.30.0.tgz#4af79140dc2d9771b4adbb4ffb87f65b71dab84d"
-  integrity sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==
+browserslist@4.30.1:
+  version "4.30.1"
+  resolved "https://registry.yarnpkg.com/browserslist/-/browserslist-4.30.1.tgz#1a603a94b464068408462bb0b65a455485be7584"
+  integrity sha512-HgwQ8fqZzW2wTpHVOL9I2NB+cCNtwqidQvnFWLsGCCJv/un56bk1Wzh2fHJRsqtPxp7r88VqAW4Ktx7cXbvSKg==
   dependencies:
-    baseline-browser-mapping "^2.11.45"
+    baseline-browser-mapping "^2.11.46"
     caniuse-lite "^1.0.30001835"
-    electron-to-chromium "^1.5.513"
-    node-releases "^2.0.70"
-    update-browserslist-db "^1.4.0"
+    electron-to-chromium "^1.5.517"
+    node-releases "^2.0.72"
+    update-browserslist-db "^1.4.1"
 
 browserslist@^4.0.0, browserslist@^4.18.1, browserslist@^4.21.4, browserslist@^4.23.3, browserslist@^4.24.0, browserslist@^4.24.4:
   version "4.24.4"
@@ -5744,6 +5749,17 @@ browserslist@^4.29.6:
     caniuse-lite "^1.0.30001826"
     electron-to-chromium "^1.5.486"
     node-releases "^2.0.64"
+    update-browserslist-db "^1.4.0"
+
+browserslist@^4.30.0:
+  version "4.30.0"
+  resolved "https://registry.yarnpkg.com/browserslist/-/browserslist-4.30.0.tgz#4af79140dc2d9771b4adbb4ffb87f65b71dab84d"
+  integrity sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==
+  dependencies:
+    baseline-browser-mapping "^2.11.45"
+    caniuse-lite "^1.0.30001835"
+    electron-to-chromium "^1.5.513"
+    node-releases "^2.0.70"
     update-browserslist-db "^1.4.0"
 
 bser@2.1.1:
@@ -7125,6 +7141,11 @@ electron-to-chromium@^1.5.513:
   version "1.5.515"
   resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.515.tgz#a8f02079137e1e184f92d3d38edfe495ce67a48c"
   integrity sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==
+
+electron-to-chromium@^1.5.517:
+  version "1.5.518"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.518.tgz#2140709aa9b29530a2b20ff61cfb14d77054e59f"
+  integrity sha512-cxFDu0L6zmUM+dcVmAk9AbxsRN6rMIoL93bldEG6dgoSWl1SCV/VfZP0eNT49pR0me3F5VsCMak6Ilwd33FlOg==
 
 electron-to-chromium@^1.5.73:
   version "1.5.114"
@@ -11055,6 +11076,11 @@ node-releases@^2.0.70:
   resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.71.tgz#d469bb3dff8318bf94a620c571edc5535b6db135"
   integrity sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==
 
+node-releases@^2.0.72:
+  version "2.0.72"
+  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.72.tgz#9b9a6974ae43e2fe27ca39945cd892ea47e729a3"
+  integrity sha512-DfKVDIpTT6idibqkOHHrgDpjY30KNm2NDr1i4pTFwDxkhS4C+9ydkx0IAV9WVMYc5kBtCsNTgTc2BXPcdRELDw==
+
 normalize-path@^3.0.0, normalize-path@~3.0.0:
   version "3.0.0"
   resolved "https://registry.yarnpkg.com/normalize-path/-/normalize-path-3.0.0.tgz#0dcd69ff23a1c9b11fd0978316644a0388216a65"
@@ -14864,6 +14890,14 @@ update-browserslist-db@^1.4.0:
   version "1.4.0"
   resolved "https://registry.yarnpkg.com/update-browserslist-db/-/update-browserslist-db-1.4.0.tgz#2b03b1089585b595fd2c38a9c021c0e40a441633"
   integrity sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==
+  dependencies:
+    escalade "^3.2.0"
+    picocolors "^1.1.1"
+
+update-browserslist-db@^1.4.1:
+  version "1.4.1"
+  resolved "https://registry.yarnpkg.com/update-browserslist-db/-/update-browserslist-db-1.4.1.tgz#fb0e77f353490b26c1b7ed7166bf3a8caffc27eb"
+  integrity sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==
   dependencies:
     escalade "^3.2.0"
     picocolors "^1.1.1"
